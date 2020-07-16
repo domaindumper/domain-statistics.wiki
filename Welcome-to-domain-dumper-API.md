@@ -7,7 +7,7 @@ Example:
 
 Get domains stats from 15 July 2020
 
-`curl https://state.domaindumper.com/data/2020/07/15/state.json`
+`curl https://state.domaindumper.com/data/state/2020/07/15/state.json`
 
 Please change your year, month and date according to your need. The file name will be always same.
 
