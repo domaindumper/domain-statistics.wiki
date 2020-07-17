@@ -1,3 +1,5 @@
+### Get root domains file to know all TLD and its manger
+
 We follow only TLD not gTLD. so you will update if any new TLD is added to the root. we update it every day and push to ripo. TLD name, TLD Type and its manager.
 
 **How to download:**
